@@ -97,7 +97,7 @@
     // YouTube: watch?v=ID, youtu.be/ID, shorts/ID
     if ((m = url.match(/(?:youtube\.com\/(?:watch\?.*v=|shorts\/)|youtu\.be\/)([\w-]{11})/))) {
       return 'https://www.youtube-nocookie.com/embed/' + m[1] +
-        '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+        '?autoplay=1&rel=0&modestbranding=1&playsinline=1&controls=0&disablekb=1&cc_load_policy=0';
     }
     // Google Drive: /file/d/ID/...
     if ((m = url.match(/drive\.google\.com\/file\/d\/([\w-]+)/))) {
