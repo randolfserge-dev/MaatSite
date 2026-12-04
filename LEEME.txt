@@ -1,0 +1,22 @@
+LANDING MAAT JURÍDICA — INSOLVENCIA PERSONA NATURAL
+====================================================
+
+Estructura:
+  index.html        -> contenido (11 bloques + cierre)
+  css/styles.css    -> estilos (colores de marca en :root, arriba del archivo)
+  js/main.js        -> video, WhatsApp, tracking, autoevaluación, carrusel
+  img/              -> fotos optimizadas y logo
+
+Antes de publicar:
+  1. Reemplazar [Nombre del abogado] y [000.000] (tarjeta profesional) en index.html
+     (aparece en el bloque de Autoridad y en el footer).
+  2. Pegar Pixel de Meta / gtag de Google Ads / Pixel de TikTok en el <head> (hay un comentario marcado).
+     main.js ya dispara "Contact" (Meta/TikTok) y "generate_lead" (Google) en cada clic a WhatsApp,
+     y "VSL_Play" cuando le dan play al video.
+  3. Ajustes rápidos en js/main.js -> objeto CONFIG:
+       whatsapp  : número de WhatsApp
+       vslUrl    : enlace normal del video (Vimeo, YouTube o Drive); se convierte solo
+       vslRatio  : '16 / 9' horizontal o '9 / 16' vertical
+
+Publicar: subir la carpeta completa (manteniendo las subcarpetas) a la raíz del hosting.
+Los parámetros utm_source / utm_campaign de la URL se agregan al mensaje de WhatsApp.
