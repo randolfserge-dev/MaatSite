@@ -17,7 +17,7 @@
     //   https://www.youtube.com/watch?v=XXXXXXXXXXX
     //   https://youtu.be/XXXXXXXXXXX
     //   https://drive.google.com/file/d/ID/view        (respaldo, carga lento)
-    vslUrl: 'https://youtu.be/kYW4Tlu_VNs',
+    vslUrl: 'https://youtu.be/MXmXxILvKJI',
 
     // Proporción del video: '16 / 9' (horizontal) o '9 / 16' (vertical)
     vslRatio: '16 / 9',
